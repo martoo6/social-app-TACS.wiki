@@ -6,9 +6,9 @@ Users
 
 GET _users_  
 GET _users/{userId}_  
-GET _users/{userId}/friends_  
-GET _users/{userId}/flights_  
-GET _users/{userId}/recommendations_  
+(HEADER userId) GET _users/friends_  
+(HEADER userId) GET _users/flights_  
+(HEADER userId) GET _users/recommendations_  
 
 POST users
 ```javascript
