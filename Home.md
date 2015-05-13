@@ -44,7 +44,7 @@ POST _users_
 ###Airports
 GET _airports?latitude={latitude}&longitude={longitude}_  
 
-GET airports/{airportCode}
+GET _airports/{airportCode}_
 
 ---
 
