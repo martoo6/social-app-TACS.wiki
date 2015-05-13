@@ -5,12 +5,9 @@
 Users
 
 GET _users_  
-GET _users/{userId}_  
-(HEADER userId) GET _users/friends_  
-(HEADER userId) GET _users/flights_  
-(HEADER userId) GET _users/recommendations_  
+GET _users/{userId}_
 
-POST users
+POST _users_
 ```javascript
 {
 "username":"username",
@@ -18,6 +15,35 @@ POST users
 "email":"email@email.c
 }
 ```
+
+
+---
+
+###Friends
+(HEADER userId) GET _friends_
+(HEADER userId) POST _friends/{friendId}_
+(HEADER userId) DELETE _friends/{friendId}_
+
+---
+
+###Recommendations
+(HEADER userId) GET _recommendations_
+(HEADER userId) PUT  _recommendations/{recommendationId}_
+(HEADER userId) DELETE _recommendations/{recommendationId}_
+(HEADER userId) POST _recommendations_
+
+```javascript
+{
+"toUserId":2,
+"flightId":5
+}
+```
+
+---
+
+###Airports
+GET _airports?latitude={latitude}&longitude={longitude}_
+
 ---
 
 ###Flights
