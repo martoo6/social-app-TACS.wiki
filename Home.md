@@ -5,9 +5,9 @@
 Users
 
 GET _users_  
-GET _users/{userId}_
+GET _users/{userId}_  
 
-POST _users_
+POST _users_  
 ```javascript
 {
 "username":"username",
@@ -20,17 +20,17 @@ POST _users_
 ---
 
 ###Friends
-(HEADER userId) GET _friends_
-(HEADER userId) POST _friends/{friendId}_
-(HEADER userId) DELETE _friends/{friendId}_
+(HEADER userId) GET _friends_  
+(HEADER userId) POST _friends/{friendId}_  
+(HEADER userId) DELETE _friends/{friendId}_  
 
 ---
 
 ###Recommendations
-(HEADER userId) GET _recommendations_
-(HEADER userId) PUT  _recommendations/{recommendationId}_
-(HEADER userId) DELETE _recommendations/{recommendationId}_
-(HEADER userId) POST _recommendations_
+(HEADER userId) GET _recommendations_  
+(HEADER userId) PUT  _recommendations/{recommendationId}_  
+(HEADER userId) DELETE _recommendations/{recommendationId}_  
+(HEADER userId) POST _recommendations_  
 
 ```javascript
 {
@@ -42,7 +42,7 @@ POST _users_
 ---
 
 ###Airports
-GET _airports?latitude={latitude}&longitude={longitude}_
+GET _airports?latitude={latitude}&longitude={longitude}_  
 
 ---
 
